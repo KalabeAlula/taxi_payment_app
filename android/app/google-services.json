@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "225854292809",
+    "project_id": "personal-site-5bb9e",
+    "storage_bucket": "personal-site-5bb9e.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:225854292809:android:94ed093f526d1656915098",
+        "android_client_info": {
+          "package_name": "com.taxipay.app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAUm7VAXgeyo94RSHpW5mBGpcWmjAtDBWY"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
